@@ -1,0 +1,21 @@
+{
+  "name": "Mr. Coil",
+  "short_name": "Mr. Coil",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://www.smo-kingshop.it/c/1981-category_default/svapaland-aromi-sigaretta-elettronica.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://www.smo-kingshop.it/c/1981-category_default/svapaland-aromi-sigaretta-elettronica.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
